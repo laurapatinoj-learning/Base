@@ -1,0 +1,5 @@
+# Salidas temporales del verificador del widget
+*
+!.gitignore
+!widget.js
+!widget.json
